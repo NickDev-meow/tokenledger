@@ -1,0 +1,29 @@
+client_id,publisher,publisher_domain,verified,internal
+slack-prod.apps.googleusercontent.com,Slack Technologies,slack.com,true,false
+zoom-workspace.apps.googleusercontent.com,Zoom Video Communications,zoom.us,true,false
+jira-cloud.apps.googleusercontent.com,Atlassian,atlassian.com,true,false
+asana-int.apps.googleusercontent.com,Asana Inc,asana.com,true,false
+calendly.apps.googleusercontent.com,Calendly LLC,calendly.com,true,false
+loom-rec.apps.googleusercontent.com,Loom Inc,loom.com,true,false
+docusign.apps.googleusercontent.com,DocuSign Inc,docusign.com,true,false
+lucid.apps.googleusercontent.com,Lucid Software,lucid.co,true,false
+bettercloud-sspm.apps.googleusercontent.com,BetterCloud,bettercloud.com,true,false
+vanta-compliance.apps.googleusercontent.com,Vanta Inc,vanta.com,true,false
+offboarding-bot.apps.googleusercontent.com,Alto Foods IT,altofoods.com,true,true
+mtgnotes-ai.apps.googleusercontent.com,MeetingNotes AI Ltd,meetingnotes.ai,false,false
+notion-so.apps.googleusercontent.com,Notion Labs,notion.so,true,false
+writeassist.apps.googleusercontent.com,WriteAssist Inc,writeassist-app.com,false,false
+zapier-int.apps.googleusercontent.com,Zapier Inc,zapier.com,true,false
+superhuman.apps.googleusercontent.com,Superhuman Labs,superhuman.com,true,false
+trello.apps.googleusercontent.com,Atlassian,atlassian.com,true,false
+expensesnap.apps.googleusercontent.com,ExpenseSnap Ltd,expensesnap.io,true,false
+tabsaver.apps.googleusercontent.com,TabSaver,tabsaver.pro,false,false
+esignnow.apps.googleusercontent.com,eSignNow,esignnow-app.com,false,false
+pdfwizard.apps.googleusercontent.com,PDF Wizard Tools,pdfwizard-tools.io,false,false
+hranalytics.apps.googleusercontent.com,HR Analytics Connect,hranalytics-connect.com,false,false
+freeinvoice.apps.googleusercontent.com,Invoice Maker,freeinvoice-maker.net,false,false
+smartcrmsync.apps.googleusercontent.com,D. Karpov,gmail.com,false,false
+0oa1terraformprov,Alto Foods Platform,altofoods.com,true,true
+0oa1vantaokta,Vanta Inc,vanta.com,true,false
+0oa1workflowbuddy,Workflow Buddy,workflowbuddy.app,false,false
+0oa1postmantoken,unknown,,false,false

@@ -1,0 +1,298 @@
+{
+ "slack-prod.apps.googleusercontent.com": {
+  "first_seen": "2024-09-08",
+  "last_used": "2026-08-18",
+  "active_users_30d": 198,
+  "source_ips": [
+   "34.114.12.41",
+   "34.64.251.175",
+   "81.2.69.1",
+   "81.2.69.100",
+   "81.2.69.103"
+  ],
+  "source_ip_count": 144
+ },
+ "jira-cloud.apps.googleusercontent.com": {
+  "first_seen": "2025-02-23",
+  "last_used": "2026-08-18",
+  "active_users_30d": 88,
+  "source_ips": [
+   "34.106.186.46",
+   "34.121.246.64",
+   "81.2.69.101",
+   "81.2.69.106",
+   "81.2.69.117"
+  ],
+  "source_ip_count": 76
+ },
+ "zoom-workspace.apps.googleusercontent.com": {
+  "first_seen": "2024-04-23",
+  "last_used": "2026-08-18",
+  "active_users_30d": 160,
+  "source_ips": [
+   "34.77.2.106",
+   "34.79.254.102",
+   "34.80.211.223",
+   "81.2.69.1",
+   "81.2.69.101"
+  ],
+  "source_ip_count": 135
+ },
+ "asana-int.apps.googleusercontent.com": {
+  "first_seen": "2024-10-19",
+  "last_used": "2026-08-18",
+  "active_users_30d": 61,
+  "source_ips": [
+   "34.91.27.167",
+   "81.2.69.105",
+   "81.2.69.12",
+   "81.2.69.120",
+   "81.2.69.121"
+  ],
+  "source_ip_count": 67
+ },
+ "tabsaver.apps.googleusercontent.com": {
+  "first_seen": "2025-09-07",
+  "last_used": "2025-12-01",
+  "active_users_30d": 0,
+  "source_ips": [
+   "34.116.146.30",
+   "81.2.69.111",
+   "81.2.69.117",
+   "81.2.69.122",
+   "81.2.69.132"
+  ],
+  "source_ip_count": 16
+ },
+ "calendly.apps.googleusercontent.com": {
+  "first_seen": "2024-08-06",
+  "last_used": "2026-08-18",
+  "active_users_30d": 40,
+  "source_ips": [
+   "34.73.161.42",
+   "81.2.69.105",
+   "81.2.69.11",
+   "81.2.69.132",
+   "81.2.69.133"
+  ],
+  "source_ip_count": 47
+ },
+ "lucid.apps.googleusercontent.com": {
+  "first_seen": "2024-06-11",
+  "last_used": "2026-08-18",
+  "active_users_30d": 14,
+  "source_ips": [
+   "34.89.159.133",
+   "34.90.247.187",
+   "81.2.69.112",
+   "81.2.69.131",
+   "81.2.69.140"
+  ],
+  "source_ip_count": 22
+ },
+ "notion-so.apps.googleusercontent.com": {
+  "first_seen": "2024-09-10",
+  "last_used": "2026-08-18",
+  "active_users_30d": 30,
+  "source_ips": [
+   "34.117.62.31",
+   "34.120.196.28",
+   "34.123.153.125",
+   "81.2.69.113",
+   "81.2.69.114"
+  ],
+  "source_ip_count": 38
+ },
+ "vanta-compliance.apps.googleusercontent.com": {
+  "first_seen": "2025-02-26",
+  "last_used": "2026-08-18",
+  "active_users_30d": 1,
+  "source_ips": [
+   "34.124.245.120",
+   "81.2.69.160"
+  ],
+  "source_ip_count": 2
+ },
+ "mtgnotes-ai.apps.googleusercontent.com": {
+  "first_seen": "2025-01-28",
+  "last_used": "2026-08-17",
+  "active_users_30d": 37,
+  "source_ips": [
+   "34.115.1.42",
+   "81.2.69.11",
+   "81.2.69.115",
+   "81.2.69.117",
+   "81.2.69.119"
+  ],
+  "source_ip_count": 42
+ },
+ "trello.apps.googleusercontent.com": {
+  "first_seen": "2025-08-12",
+  "last_used": "2026-08-13",
+  "active_users_30d": 3,
+  "source_ips": [
+   "34.118.168.65",
+   "81.2.69.115",
+   "81.2.69.12",
+   "81.2.69.15",
+   "81.2.69.171"
+  ],
+  "source_ip_count": 13
+ },
+ "superhuman.apps.googleusercontent.com": {
+  "first_seen": "2025-12-07",
+  "last_used": "2026-08-18",
+  "active_users_30d": 5,
+  "source_ips": [
+   "34.80.147.84",
+   "34.83.157.106",
+   "81.2.69.123",
+   "81.2.69.223",
+   "81.2.69.236"
+  ],
+  "source_ip_count": 7
+ },
+ "docusign.apps.googleusercontent.com": {
+  "first_seen": "2024-07-22",
+  "last_used": "2026-08-17",
+  "active_users_30d": 12,
+  "source_ips": [
+   "34.109.189.66",
+   "81.2.69.1",
+   "81.2.69.106",
+   "81.2.69.110",
+   "81.2.69.111"
+  ],
+  "source_ip_count": 29
+ },
+ "expensesnap.apps.googleusercontent.com": {
+  "first_seen": "2025-03-21",
+  "last_used": "2026-01-20",
+  "active_users_30d": 0,
+  "source_ips": [
+   "34.93.163.4",
+   "81.2.69.1",
+   "81.2.69.114",
+   "81.2.69.123",
+   "81.2.69.140"
+  ],
+  "source_ip_count": 15
+ },
+ "smartcrmsync.apps.googleusercontent.com": {
+  "first_seen": "2025-06-09",
+  "last_used": "2026-07-05",
+  "active_users_30d": 0,
+  "source_ips": [
+   "34.67.138.34",
+   "81.2.69.1",
+   "81.2.69.130",
+   "81.2.69.218"
+  ],
+  "source_ip_count": 4
+ },
+ "pdfwizard.apps.googleusercontent.com": {
+  "first_seen": "2024-09-16",
+  "last_used": "2025-07-02",
+  "active_users_30d": 0,
+  "source_ips": [
+   "34.122.114.154",
+   "81.2.69.106",
+   "81.2.69.165",
+   "81.2.69.206",
+   "81.2.69.27"
+  ],
+  "source_ip_count": 7
+ },
+ "writeassist.apps.googleusercontent.com": {
+  "first_seen": "2025-08-06",
+  "last_used": "2026-08-17",
+  "active_users_30d": 19,
+  "source_ips": [
+   "34.67.9.227",
+   "34.73.34.116",
+   "81.2.69.107",
+   "81.2.69.120",
+   "81.2.69.126"
+  ],
+  "source_ip_count": 27
+ },
+ "loom-rec.apps.googleusercontent.com": {
+  "first_seen": "2025-07-31",
+  "last_used": "2026-08-18",
+  "active_users_30d": 35,
+  "source_ips": [
+   "34.74.28.42",
+   "34.79.19.6",
+   "34.80.154.10",
+   "81.2.69.110",
+   "81.2.69.112"
+  ],
+  "source_ip_count": 43
+ },
+ "esignnow.apps.googleusercontent.com": {
+  "first_seen": "2024-08-05",
+  "last_used": "2025-12-21",
+  "active_users_30d": 0,
+  "source_ips": [
+   "34.127.191.171",
+   "81.2.69.133",
+   "81.2.69.228",
+   "81.2.69.252",
+   "81.2.69.31"
+  ],
+  "source_ip_count": 9
+ },
+ "hranalytics.apps.googleusercontent.com": {
+  "first_seen": "2024-10-30",
+  "last_used": "2025-10-17",
+  "active_users_30d": 0,
+  "source_ips": [
+   "34.74.104.220",
+   "81.2.69.49"
+  ],
+  "source_ip_count": 2
+ },
+ "zapier-int.apps.googleusercontent.com": {
+  "first_seen": "2024-03-23",
+  "last_used": "2026-08-18",
+  "active_users_30d": 6,
+  "source_ips": [
+   "34.75.178.103",
+   "34.84.226.28",
+   "81.2.69.108",
+   "81.2.69.151",
+   "81.2.69.19"
+  ],
+  "source_ip_count": 11
+ },
+ "freeinvoice.apps.googleusercontent.com": {
+  "first_seen": "2025-12-20",
+  "last_used": null,
+  "active_users_30d": 0,
+  "source_ips": [
+   "81.2.69.119",
+   "81.2.69.70"
+  ],
+  "source_ip_count": 2
+ },
+ "bettercloud-sspm.apps.googleusercontent.com": {
+  "first_seen": "2024-12-21",
+  "last_used": "2026-08-18",
+  "active_users_30d": 1,
+  "source_ips": [
+   "34.79.121.55",
+   "81.2.69.59"
+  ],
+  "source_ip_count": 2
+ },
+ "offboarding-bot.apps.googleusercontent.com": {
+  "first_seen": "2024-12-03",
+  "last_used": "2026-08-18",
+  "active_users_30d": 1,
+  "source_ips": [
+   "34.103.236.224",
+   "81.2.69.24"
+  ],
+  "source_ip_count": 2
+ }
+}

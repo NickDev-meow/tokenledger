@@ -1,0 +1,195 @@
+{
+ "exported_at": "2026-08-18",
+ "apps": [
+  {
+   "id": "0oa1terraformprov",
+   "clientId": "0oa1terraformprov",
+   "label": "Terraform Okta Provider",
+   "status": "ACTIVE",
+   "signOnMode": "OPENID_CONNECT",
+   "publisher": "Alto Foods Platform",
+   "publisherDomain": "altofoods.com",
+   "verifiedPublisher": true,
+   "internal": true
+  },
+  {
+   "id": "0oa1vantaokta",
+   "clientId": "0oa1vantaokta",
+   "label": "Vanta Okta Connector",
+   "status": "ACTIVE",
+   "signOnMode": "OPENID_CONNECT",
+   "publisher": "Vanta Inc",
+   "publisherDomain": "vanta.com",
+   "verifiedPublisher": true,
+   "internal": false
+  },
+  {
+   "id": "0oa1workflowbuddy",
+   "clientId": "0oa1workflowbuddy",
+   "label": "Workflow Buddy",
+   "status": "ACTIVE",
+   "signOnMode": "OPENID_CONNECT",
+   "publisher": "Workflow Buddy",
+   "publisherDomain": "workflowbuddy.app",
+   "verifiedPublisher": false,
+   "internal": false
+  },
+  {
+   "id": "0oa1postmantoken",
+   "clientId": "0oa1postmantoken",
+   "label": "Postman (personal token)",
+   "status": "ACTIVE",
+   "signOnMode": "OPENID_CONNECT",
+   "publisher": "unknown",
+   "publisherDomain": "",
+   "verifiedPublisher": false,
+   "internal": false
+  }
+ ],
+ "grants": [
+  {
+   "id": "oag69918529767",
+   "status": "ACTIVE",
+   "clientId": "0oa1terraformprov",
+   "userId": "00u79004854141832",
+   "userEmail": "svc-1@altofoods.com",
+   "scopeId": "okta.apps.manage",
+   "created": "2026-01-03T09:14:02.000Z"
+  },
+  {
+   "id": "oag60769425930",
+   "status": "ACTIVE",
+   "clientId": "0oa1terraformprov",
+   "userId": "00u79004854141832",
+   "userEmail": "svc-1@altofoods.com",
+   "scopeId": "okta.groups.manage",
+   "created": "2026-01-03T09:14:02.000Z"
+  },
+  {
+   "id": "oag89298605727",
+   "status": "ACTIVE",
+   "clientId": "0oa1terraformprov",
+   "userId": "00u79004854141832",
+   "userEmail": "svc-1@altofoods.com",
+   "scopeId": "okta.policies.manage",
+   "created": "2026-01-03T09:14:02.000Z"
+  },
+  {
+   "id": "oag01381194000",
+   "status": "ACTIVE",
+   "clientId": "0oa1terraformprov",
+   "userId": "00u79004854141832",
+   "userEmail": "svc-1@altofoods.com",
+   "scopeId": "okta.users.manage",
+   "created": "2026-01-03T09:14:02.000Z"
+  },
+  {
+   "id": "oag31343056807",
+   "status": "ACTIVE",
+   "clientId": "0oa1vantaokta",
+   "userId": "00u65197332755986",
+   "userEmail": "svc-2@altofoods.com",
+   "scopeId": "okta.users.read",
+   "created": "2025-02-16T09:14:02.000Z"
+  },
+  {
+   "id": "oag65612641643",
+   "status": "ACTIVE",
+   "clientId": "0oa1vantaokta",
+   "userId": "00u65197332755986",
+   "userEmail": "svc-2@altofoods.com",
+   "scopeId": "okta.logs.read",
+   "created": "2025-02-16T09:14:02.000Z"
+  },
+  {
+   "id": "oag45078221642",
+   "status": "ACTIVE",
+   "clientId": "0oa1vantaokta",
+   "userId": "00u65197332755986",
+   "userEmail": "svc-2@altofoods.com",
+   "scopeId": "okta.apps.read",
+   "created": "2025-02-16T09:14:02.000Z"
+  },
+  {
+   "id": "oag38096359776",
+   "status": "ACTIVE",
+   "clientId": "0oa1workflowbuddy",
+   "userId": "00u23661078073066",
+   "userEmail": "hana.tanaka@altofoods.com",
+   "scopeId": "okta.users.read",
+   "created": "2025-11-06T09:14:02.000Z"
+  },
+  {
+   "id": "oag21588753635",
+   "status": "ACTIVE",
+   "clientId": "0oa1workflowbuddy",
+   "userId": "00u23661078073066",
+   "userEmail": "hana.tanaka@altofoods.com",
+   "scopeId": "okta.groups.manage",
+   "created": "2025-11-06T09:14:02.000Z"
+  },
+  {
+   "id": "oag12168479982",
+   "status": "ACTIVE",
+   "clientId": "0oa1workflowbuddy",
+   "userId": "00u23661078073066",
+   "userEmail": "hana.tanaka@altofoods.com",
+   "scopeId": "okta.eventHooks.manage",
+   "created": "2025-11-06T09:14:02.000Z"
+  },
+  {
+   "id": "oag01518629923",
+   "status": "ACTIVE",
+   "clientId": "0oa1workflowbuddy",
+   "userId": "00u68228353287864",
+   "userEmail": "mei.yilmaz@altofoods.com",
+   "scopeId": "okta.users.read",
+   "created": "2025-10-28T09:14:02.000Z"
+  },
+  {
+   "id": "oag70478559846",
+   "status": "ACTIVE",
+   "clientId": "0oa1workflowbuddy",
+   "userId": "00u68228353287864",
+   "userEmail": "mei.yilmaz@altofoods.com",
+   "scopeId": "okta.groups.manage",
+   "created": "2025-10-28T09:14:02.000Z"
+  },
+  {
+   "id": "oag78073918065",
+   "status": "ACTIVE",
+   "clientId": "0oa1workflowbuddy",
+   "userId": "00u68228353287864",
+   "userEmail": "mei.yilmaz@altofoods.com",
+   "scopeId": "okta.eventHooks.manage",
+   "created": "2025-10-28T09:14:02.000Z"
+  },
+  {
+   "id": "oag23808877109",
+   "status": "ACTIVE",
+   "clientId": "0oa1postmantoken",
+   "userId": "00u22605503628536",
+   "userEmail": "iris.duarte@altofoods.com",
+   "scopeId": "okta.users.manage",
+   "created": "2025-11-17T09:14:02.000Z"
+  },
+  {
+   "id": "oag39803995891",
+   "status": "ACTIVE",
+   "clientId": "0oa1postmantoken",
+   "userId": "00u22605503628536",
+   "userEmail": "iris.duarte@altofoods.com",
+   "scopeId": "okta.groups.read",
+   "created": "2025-11-17T09:14:02.000Z"
+  },
+  {
+   "id": "oag40128092873",
+   "status": "ACTIVE",
+   "clientId": "0oa1postmantoken",
+   "userId": "00u22605503628536",
+   "userEmail": "iris.duarte@altofoods.com",
+   "scopeId": "okta.logs.read",
+   "created": "2025-11-17T09:14:02.000Z"
+  }
+ ]
+}

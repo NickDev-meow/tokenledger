@@ -1,0 +1,108 @@
+{
+ "approved_apps": [
+  {
+   "client_id": "slack-prod.apps.googleusercontent.com",
+   "name": "Slack",
+   "owner": "IT Collaboration",
+   "approved_on": "2023-02-14",
+   "last_review": "2026-03-30",
+   "data_classification": "internal"
+  },
+  {
+   "client_id": "zoom-workspace.apps.googleusercontent.com",
+   "name": "Zoom",
+   "owner": "IT Collaboration",
+   "approved_on": "2023-01-09",
+   "last_review": "2026-02-11",
+   "data_classification": "internal"
+  },
+  {
+   "client_id": "jira-cloud.apps.googleusercontent.com",
+   "name": "Atlassian Jira Cloud",
+   "owner": "Engineering Ops",
+   "approved_on": "2023-06-20",
+   "last_review": "2026-06-02",
+   "data_classification": "internal"
+  },
+  {
+   "client_id": "asana-int.apps.googleusercontent.com",
+   "name": "Asana",
+   "owner": "PMO",
+   "approved_on": "2024-04-18",
+   "last_review": "2026-04-22",
+   "data_classification": "internal"
+  },
+  {
+   "client_id": "calendly.apps.googleusercontent.com",
+   "name": "Calendly",
+   "owner": "IT Collaboration",
+   "approved_on": "2023-08-01",
+   "last_review": "2025-01-15",
+   "data_classification": "internal"
+  },
+  {
+   "client_id": "loom-rec.apps.googleusercontent.com",
+   "name": "Loom",
+   "owner": "IT Collaboration",
+   "approved_on": "2024-09-12",
+   "last_review": "2026-05-19",
+   "data_classification": "internal"
+  },
+  {
+   "client_id": "docusign.apps.googleusercontent.com",
+   "name": "DocuSign",
+   "owner": "Legal",
+   "approved_on": "2023-03-27",
+   "last_review": "2024-11-02",
+   "data_classification": "confidential"
+  },
+  {
+   "client_id": "lucid.apps.googleusercontent.com",
+   "name": "Lucidchart",
+   "owner": "Engineering Ops",
+   "approved_on": "2024-02-06",
+   "last_review": "2026-01-28",
+   "data_classification": "internal"
+  },
+  {
+   "client_id": "bettercloud-sspm.apps.googleusercontent.com",
+   "name": "BetterCloud",
+   "owner": "Enterprise Security",
+   "approved_on": "2025-03-04",
+   "last_review": "2026-07-14",
+   "data_classification": "restricted"
+  },
+  {
+   "client_id": "vanta-compliance.apps.googleusercontent.com",
+   "name": "Vanta",
+   "owner": "GRC",
+   "approved_on": "2025-06-11",
+   "last_review": "2026-06-11",
+   "data_classification": "restricted"
+  },
+  {
+   "client_id": "offboarding-bot.apps.googleusercontent.com",
+   "name": "altofoods-offboarding-bot",
+   "owner": "IT Automation",
+   "approved_on": "2025-01-20",
+   "last_review": "2026-05-05",
+   "data_classification": "restricted"
+  },
+  {
+   "client_id": "0oa1terraformprov",
+   "name": "Terraform Okta Provider",
+   "owner": "Platform Engineering",
+   "approved_on": "2025-02-17",
+   "last_review": "2026-04-09",
+   "data_classification": "restricted"
+  },
+  {
+   "client_id": "0oa1vantaokta",
+   "name": "Vanta Okta Connector",
+   "owner": "GRC",
+   "approved_on": "2025-06-11",
+   "last_review": "2026-06-11",
+   "data_classification": "restricted"
+  }
+ ]
+}

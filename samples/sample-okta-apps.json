@@ -1,0 +1,30 @@
+[
+ {
+  "id": "0oa1terraformprov",
+  "clientId": "0oa1terraformprov",
+  "label": "Terraform Okta Provider",
+  "status": "ACTIVE",
+  "signOnMode": "OPENID_CONNECT"
+ },
+ {
+  "id": "0oa1vantaokta",
+  "clientId": "0oa1vantaokta",
+  "label": "Vanta Okta Connector",
+  "status": "ACTIVE",
+  "signOnMode": "OPENID_CONNECT"
+ },
+ {
+  "id": "0oa1workflowbuddy",
+  "clientId": "0oa1workflowbuddy",
+  "label": "Workflow Buddy",
+  "status": "ACTIVE",
+  "signOnMode": "OPENID_CONNECT"
+ },
+ {
+  "id": "0oa1postmantoken",
+  "clientId": "0oa1postmantoken",
+  "label": "Postman (personal token)",
+  "status": "ACTIVE",
+  "signOnMode": "OPENID_CONNECT"
+ }
+]

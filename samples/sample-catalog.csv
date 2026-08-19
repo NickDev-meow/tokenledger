@@ -1,0 +1,14 @@
+client_id,name,owner,approved_on,last_review,data_classification
+slack-prod.apps.googleusercontent.com,Slack,IT Collaboration,2023-02-14,2026-03-30,internal
+zoom-workspace.apps.googleusercontent.com,Zoom,IT Collaboration,2023-01-09,2026-02-11,internal
+jira-cloud.apps.googleusercontent.com,Atlassian Jira Cloud,Engineering Ops,2023-06-20,2026-06-02,internal
+asana-int.apps.googleusercontent.com,Asana,PMO,2024-04-18,2026-04-22,internal
+calendly.apps.googleusercontent.com,Calendly,IT Collaboration,2023-08-01,2025-01-15,internal
+loom-rec.apps.googleusercontent.com,Loom,IT Collaboration,2024-09-12,2026-05-19,internal
+docusign.apps.googleusercontent.com,DocuSign,Legal,2023-03-27,2024-11-02,confidential
+lucid.apps.googleusercontent.com,Lucidchart,Engineering Ops,2024-02-06,2026-01-28,internal
+bettercloud-sspm.apps.googleusercontent.com,BetterCloud,Enterprise Security,2025-03-04,2026-07-14,restricted
+vanta-compliance.apps.googleusercontent.com,Vanta,GRC,2025-06-11,2026-06-11,restricted
+offboarding-bot.apps.googleusercontent.com,altofoods-offboarding-bot,IT Automation,2025-01-20,2026-05-05,restricted
+0oa1terraformprov,Terraform Okta Provider,Platform Engineering,2025-02-17,2026-04-09,restricted
+0oa1vantaokta,Vanta Okta Connector,GRC,2025-06-11,2026-06-11,restricted
